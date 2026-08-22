@@ -1,0 +1,27 @@
+<div class="container mt-3">
+    <h3 class="text-warning">Listado de Productos</h3>
+    <ul class="list-group w-50 mx-auto">
+        @for (producto of productos; track producto) {
+        <li class="list-group-item text-center">
+            {{producto.descripcion}},
+            ${{producto.precio}}
+        </li>
+        }
+    </ul>
+    <div class="text-success ">
+        <h5 class="container mt-3">Agregar nuevo Producto </h5>
+    </div>
+
+    <form class="d-flex justify-content-between align-items-ceneter my-4 w-50 mx-auto">
+        <input type="text" id="descripcion" name="descripcion" placeholder="Descripcion Producto" class="form-control me-2 w-75" 
+        autocomplete="off" [(ngModel)]="descripcionInput" />
+
+        <input type="number" id="precio" name="precio" class="form-control me-2 w-25" 
+        placeholder="Precio" [(ngModel)]="precioInput" />
+
+        <button type="submit" class="btn btn-primary" 
+        (click)="agregarProducto()" >
+            Agregar
+        </button>
+    </form>
+</div>
