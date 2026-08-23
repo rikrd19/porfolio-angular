@@ -11,11 +11,9 @@ import { ResultadoComponent } from "./resultado/resultado.component";
 })
 export class CalculadoraComponent {
 
-  resultadoPadre: number = 0;
+  resultado: number = 0;
 
   procesarResultado(resultadoHijo: number) {
-    this.resultadoPadre = resultadoHijo;
+    this.resultado = resultadoHijo;
   }
-
-
 }
