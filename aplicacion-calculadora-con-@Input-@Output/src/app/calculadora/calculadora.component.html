@@ -1,5 +1,5 @@
 <div class="w-50 mx-auto p-3 border border-success border-4 rounded">
     <h5 class="text-success text-center">Calculadora (Padre)</h5>
     <app-formulario (resultadoSuma)="procesarResultado($event)" />
-    <app-resultado [resultadoHijo]="resultado" />
+    <app-monto-resultado [resultadoHijo]="resultadoPadre"/>
 </div>
