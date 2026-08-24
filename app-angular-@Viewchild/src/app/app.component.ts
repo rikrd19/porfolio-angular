@@ -14,7 +14,6 @@ import { ViewChildComponent } from "./view-child/view-child.component";
   selector: 'app-root',
   imports: [RouterOutlet, ComponenteIfComponent, AgregarTareaComponent, ComponenteForComponent, PadreComponent, ViewChildComponent],
   templateUrl: './app.component.html'
-
 })
 export class AppComponent {
   title = 'Decorador @ViewChild en Angular';
