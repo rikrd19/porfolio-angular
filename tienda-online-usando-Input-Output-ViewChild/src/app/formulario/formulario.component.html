@@ -1,0 +1,16 @@
+<div class="mb-3 border border-success ">
+    <h5 class="container mt-3">Agregar nuevo Producto </h5>
+
+    <form class="d-flex justify-content-between align-items-ceneter my-4 w-75 mx-auto"
+        (submit)="agregarProducto($event)">
+        <input class="form-control me-2 w-50"  type="text" id="descripcion" name="descripcion" placeholder="Descripcion Producto"
+            autocomplete="off" #descripcionInput />
+
+        <input type="number" id="precio" name="precio" class="form-control me-2 w-25" placeholder="Precio"
+            #precioInput />
+
+        <button type="submit" class="btn btn-primary" >
+            Agregar
+        </button>
+    </form>
+</div>
